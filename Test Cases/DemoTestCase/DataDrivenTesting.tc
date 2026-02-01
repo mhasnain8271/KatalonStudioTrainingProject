@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>DataDrivenTesting</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>299f4eef-8d2b-4e01-9488-0bd17abff8ac</testCaseGuid>
+   <testDataLinks>
+      <combinationType>ONE</combinationType>
+      <id>f20c8056-6bb7-4417-9dd4-ae01b1197fe6</id>
+      <iterationEntity>
+         <iterationType>ALL</iterationType>
+         <value></value>
+      </iterationEntity>
+      <testDataId>Data Files/LoginData</testDataId>
+   </testDataLinks>
+   <variableLinks>
+      <testDataLinkId>f20c8056-6bb7-4417-9dd4-ae01b1197fe6</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>username</value>
+      <variableId>4a4631b1-f564-4fa8-88e2-3de8cf38a64b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>f20c8056-6bb7-4417-9dd4-ae01b1197fe6</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>password</value>
+      <variableId>8adb8b00-b6c0-42ba-9f94-013523ba14c8</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId>f20c8056-6bb7-4417-9dd4-ae01b1197fe6</testDataLinkId>
+      <type>DATA_COLUMN</type>
+      <value>statusExpected</value>
+      <variableId>780c37a0-0dee-4027-a524-7d12b78fadf1</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>4a4631b1-f564-4fa8-88e2-3de8cf38a64b</id>
+      <masked>false</masked>
+      <name>username</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>8adb8b00-b6c0-42ba-9f94-013523ba14c8</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+   <variable>
+      <defaultValue>''</defaultValue>
+      <description></description>
+      <id>780c37a0-0dee-4027-a524-7d12b78fadf1</id>
+      <masked>false</masked>
+      <name>statusExpected</name>
+   </variable>
+</TestCaseEntity>
